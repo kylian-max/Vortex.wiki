@@ -1,1 +1,0 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D4AFF,100:1D75C9&height=95&section=footer&text=VORTEX.&fontSize=34&fontColor=ffffff&fontAlignY=58&animation=fadeIn" width="100%" />
