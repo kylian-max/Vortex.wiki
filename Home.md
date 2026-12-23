@@ -17,3 +17,5 @@ Vortex est conçu comme une application web légère et autonome, pensée pour u
 ## Stack & architecture
 - **Front-end** : HTML5, CSS3 (variables CSS, thèmes clair/sombre, responsive) et JavaScript natif.
 - **Format** : fichier uniquesans dépendance lourde.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D4AFF,100:1D75C9&height=95&section=footer&text=VORTEX.&fontSize=34&fontColor=ffffff&fontAlignY=58&animation=fadeIn" width="100%" />
