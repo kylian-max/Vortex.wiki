@@ -32,7 +32,7 @@
 
 [![Assistant IA](https://img.shields.io/badge/ASSISTANT_IA-27223B?style=for-the-badge&logoColor=white)](Assistant-IA)
 <br>
-[![Les Paramètre](https://img.shields.io/badge/PARAMÈTRES-1C2B3D?style=for-the-badge&logoColor=white)](Les-Paramètre)
+[![Les Paramètre](https://img.shields.io/badge/LES_PARAMÈTRE-1C2B3D?style=for-the-badge&logoColor=white)](Les-Paramètre)
 
 </div>
 
