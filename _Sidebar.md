@@ -5,7 +5,6 @@
 <sub><b>WIKI & DOCUMENTATION OFFICIELLE</b></sub>
 
 <br><br>
-
 [![Accueil](https://img.shields.io/badge/✦_HOME-151722?style=for-the-badge&logoColor=white)](Home)
 
 </div>
