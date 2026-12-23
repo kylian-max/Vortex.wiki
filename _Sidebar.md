@@ -6,33 +6,33 @@
 
 <br><br>
 
-[![Accueil](https://img.shields.io/badge/✦_ACCUEIL-151722?style=for-the-badge&logoColor=white)](Home)
+[![Accueil](https://img.shields.io/badge/✦_HOME-151722?style=for-the-badge&logoColor=white)](Home)
 
 </div>
 
 ---
 
-### ◈ Modules principaux
+### Modules principaux
 
 <div align="center">
 
-[![Routines](https://img.shields.io/badge/Routines-Habitudes_%26_Séries-6D4AFF?style=flat-square)](Routines)
+[![Routine](https://img.shields.io/badge/ROUTINE-6D4AFF?style=for-the-badge&logoColor=white)](Routine)
 <br>
-[![Focus](https://img.shields.io/badge/Focus_%26_Badges-Sessions_%26_Paliers-1D75C9?style=flat-square)](Focus)
+[![Focus et badge](https://img.shields.io/badge/FOCUS_%26_BADGE-1D75C9?style=for-the-badge&logoColor=white)](Focus-et-badge)
 <br>
-[![Calendrier](https://img.shields.io/badge/Calendrier-Planning_%26_Aperçu-5534E0?style=flat-square)](Calendrier)
+[![calendrier](https://img.shields.io/badge/CALENDRIER-5534E0?style=for-the-badge&logoColor=white)](calendrier)
 
 </div>
 
 ---
 
-### ◈ Système & Avancé
+### Système & Avancé
 
 <div align="center">
 
-[![IA](https://img.shields.io/badge/IA-Assistant_%26_Architecture-27223B?style=flat-square)](IA)
+[![Assistant IA](https://img.shields.io/badge/ASSISTANT_IA-27223B?style=for-the-badge&logoColor=white)](Assistant-IA)
 <br>
-[![Paramètres](https://img.shields.io/badge/Paramètres-Thèmes_%26_Clés_API-1C2B3D?style=flat-square)](Parametres)
+[![Les Paramètre](https://img.shields.io/badge/PARAMÈTRES-1C2B3D?style=for-the-badge&logoColor=white)](Les-Paramètre)
 
 </div>
 
