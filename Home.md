@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D4AFF,100:1D75C9&height=95§ion=header&text=VORTEX.&fontSize=34&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" />
+
 # Vortex. — Wiki
 
 Bienvenue sur la documentation officielle de **Vortex.**, l'application web dédiée aux routines quotidiennes, au focus et au calendrier.
